@@ -1,0 +1,136 @@
+/* RESET */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* VARIABLES */
+:root{
+    --primary:#6366f1;
+    --primary-light:#eef2ff;
+    --dark:#0f172a;
+    --slate:#64748b;
+    --border:#e2e8f0;
+    --bg:#f8fafc;
+}
+
+/* BODY */
+body{
+    font-family:'Segoe UI', Tahoma, sans-serif;
+    background: radial-gradient(circle at top, #e2e8f0, #f8fafc);
+    min-height:100vh;
+}
+
+/* NAVBAR */
+nav{
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+    padding:15px 30px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+    box-shadow:0 8px 20px rgba(0,0,0,0.2);
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    gap:15px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    font-weight:600;
+    padding:8px 16px;
+    border-radius:20px;
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+    background:var(--primary);
+}
+
+/* CONTENEDOR */
+.contenedor{
+    max-width:600px;
+    margin:50px auto;
+    background:white;
+    padding:35px;
+    border-radius:25px;
+    box-shadow:0 20px 40px rgba(0,0,0,0.08);
+}
+
+/* TITULO */
+h2{
+    text-align:center;
+    color:var(--dark);
+    margin-bottom:25px;
+}
+
+/* CAMPOS */
+.grupo{
+    margin-bottom:18px;
+}
+
+label{
+    display:block;
+    font-weight:600;
+    margin-bottom:6px;
+    color:var(--dark);
+}
+
+input, select{
+    width:100%;
+    padding:12px;
+    border-radius:12px;
+    border:2px solid var(--border);
+    font-size:0.95rem;
+    transition:0.2s;
+}
+
+/* FOCUS */
+input:focus, select:focus{
+    outline:none;
+    border-color:var(--primary);
+    box-shadow:0 0 0 3px var(--primary-light);
+}
+
+/* SELECT MULTIPLE */
+select[multiple]{
+    height:auto;
+    background:#f9fafb;
+}
+
+/* BOTÓN */
+button{
+    width:100%;
+    padding:14px;
+    border:none;
+    border-radius:14px;
+    background:linear-gradient(135deg, var(--primary), #4f46e5);
+    color:white;
+    font-weight:700;
+    font-size:1rem;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    transform:scale(1.03);
+    box-shadow:0 10px 20px rgba(99,102,241,0.3);
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+    nav{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    nav ul{
+        flex-direction:column;
+        margin-top:10px;
+    }
+}

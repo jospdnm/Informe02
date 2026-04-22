@@ -1,0 +1,107 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Fondo general */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    color: #333;
+}
+
+/* NAVBAR */
+.principal {
+    background: rgba(0, 0, 0, 0.8);
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+.principal h1 {
+    margin-bottom: 10px;
+    font-size: 28px;
+    color: #00e5ff;
+}
+
+/* Menú */
+.principal ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.principal ul li a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    padding: 8px 15px;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+.principal ul li a:hover {
+    background: #00e5ff;
+    color: black;
+}
+
+/* Contenedor principal */
+.padre {
+    display: flex;
+    justify-content: center;
+    padding: 40px 20px;
+}
+
+.hijo {
+    max-width: 1000px;
+    width: 100%;
+}
+
+/* Tarjeta principal */
+.nieto {
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.3);
+    text-align: center;
+}
+
+/* Título */
+.nieto h2 {
+    margin-bottom: 20px;
+    color: #2a5298;
+    font-size: 26px;
+}
+
+/* Texto */
+.nieto p {
+    text-align: justify;
+    margin-bottom: 20px;
+    line-height: 1.6;
+}
+
+/* Imágenes */
+.nieto img {
+    width: 45%;
+    margin: 10px;
+    border-radius: 15px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.nieto img:hover {
+    transform: scale(1.05);
+    box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.4);
+}
+
+/* Footer */
+footer {
+    background: black;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+    font-size: 14px;
+}
